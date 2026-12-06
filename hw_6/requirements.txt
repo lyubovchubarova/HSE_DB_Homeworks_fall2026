@@ -1,0 +1,5 @@
+pyspark==4.0.1
+numpy==1.26.4
+matplotlib==3.10.7
+pytest==8.0.2
+psutil==5.9.0

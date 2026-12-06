@@ -1,0 +1,77 @@
+{
+  "data": {
+    "n": 10000000,
+    "schema_version": "seminar9-v1",
+    "features": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5"
+    ],
+    "split_salt": "split",
+    "seed": 42,
+    "source": "Семинар 9: генерация 10 млн строк в Spark"
+  },
+  "resources": {
+    "master": "local[4]",
+    "cores": 4,
+    "partitions": 8,
+    "driver_memory": "4g",
+    "wall_budget_seconds": 14400
+  },
+  "sgd": {
+    "learning_rates": [
+      0.2,
+      1.0,
+      4.0
+    ],
+    "l2_values": [
+      0.0,
+      0.01
+    ],
+    "max_iter": 60,
+    "patience": 5,
+    "min_delta": 0.0001,
+    "batch_fraction": 0.1,
+    "block_size": 16384,
+    "pr_bins": 2000
+  },
+  "control": {
+    "maxIter": 100,
+    "tol": 1e-06,
+    "elasticNetParam": 0.0,
+    "standardization": false
+  },
+  "forest": {
+    "numTrees": [
+      10,
+      20
+    ],
+    "maxDepth": [
+      4,
+      8
+    ],
+    "maxBins": [
+      32
+    ],
+    "featureSubsetStrategy": [
+      "sqrt",
+      "all"
+    ],
+    "subsamplingRate": 0.8,
+    "bootstrap": true,
+    "seed": 42
+  },
+  "evaluation": {
+    "primary_metric": "PR-AUC",
+    "threshold": 0.5,
+    "validation_thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "repeats": 3,
+    "auc_num_bins": 0
+  }
+}

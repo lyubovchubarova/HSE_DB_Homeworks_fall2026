@@ -1,0 +1,49 @@
+{
+  "run_id": "select_control",
+  "phase": "selection",
+  "family": "control",
+  "parameters": {
+    "maxIter": 100,
+    "tol": 1e-06,
+    "elasticNetParam": 0.0,
+    "standardization": false,
+    "regParam": 0.0
+  },
+  "fit_seconds": 4.54035741700136,
+  "validation_seconds": 5.832967250000365,
+  "total_seconds": 10.373324667001725,
+  "validation": {
+    "PR-AUC": 0.9302087042990473,
+    "ROC-AUC": 0.9444875303411121,
+    "log_loss": 0.2985993359962479,
+    "precision": 0.8498127897703465,
+    "recall": 0.840716577047485,
+    "threshold": 0.5,
+    "rows": 1499922
+  },
+  "thresholds": [
+    {
+      "threshold": 0.3,
+      "precision": 0.7841735558975415,
+      "recall": 0.9282085722393999
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.8498127897703465,
+      "recall": 0.840716577047485
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9049981157049956,
+      "recall": 0.7243166382629084
+    }
+  ],
+  "coefficients": [
+    2.1499009017242323,
+    -1.4561273719573242,
+    -2.488884160027272,
+    0.4463985346182749,
+    0.44610423992358
+  ],
+  "intercept": -0.5446112601192317
+}

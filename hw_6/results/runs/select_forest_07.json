@@ -1,0 +1,72 @@
+{
+  "run_id": "select_forest_07",
+  "phase": "selection",
+  "family": "forest",
+  "parameters": {
+    "numTrees": 20,
+    "maxDepth": 8,
+    "maxBins": 32,
+    "featureSubsetStrategy": "all",
+    "subsamplingRate": 0.8,
+    "bootstrap": true,
+    "seed": 42
+  },
+  "fit_seconds": 34.2489133750023,
+  "validation_seconds": 1.1954124580006464,
+  "total_seconds": 35.44432583300295,
+  "validation": {
+    "PR-AUC": 0.9765350061937297,
+    "ROC-AUC": 0.9797525290838769,
+    "log_loss": 0.1787512892741815,
+    "precision": 0.9284744883045296,
+    "recall": 0.9250021915715871,
+    "threshold": 0.5,
+    "rows": 1499922
+  },
+  "thresholds": [
+    {
+      "threshold": 0.3,
+      "precision": 0.896004879536444,
+      "recall": 0.9472730163305514
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.9284744883045296,
+      "recall": 0.9250021915715871
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9522133593722214,
+      "recall": 0.8751472810397113
+    }
+  ],
+  "feature_importances": [
+    0.28302699909382006,
+    0.16635562936246556,
+    0.5364309601136683,
+    0.006998750946428006,
+    0.007187660483618056
+  ],
+  "tree_depths": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ]
+}

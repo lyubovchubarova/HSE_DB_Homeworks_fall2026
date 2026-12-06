@@ -1,0 +1,98 @@
+{
+  "total_rows": 10000000,
+  "parts": {
+    "train": {
+      "rows": 6998732,
+      "positives": 3140601,
+      "positive_fraction": 0.44873857150123764
+    },
+    "validation": {
+      "rows": 1499922,
+      "positives": 673033,
+      "positive_fraction": 0.44871199969065056
+    },
+    "test": {
+      "rows": 1501346,
+      "positives": 673902,
+      "positive_fraction": 0.44886521827746567
+    }
+  },
+  "schema_version": "seminar9-v1",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "id",
+        "type": "long",
+        "nullable": false,
+        "metadata": {}
+      },
+      {
+        "name": "label",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "split",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "features",
+        "type": {
+          "type": "udt",
+          "class": "org.apache.spark.ml.linalg.VectorUDT",
+          "pyClass": "pyspark.ml.linalg.VectorUDT",
+          "sqlType": {
+            "type": "struct",
+            "fields": [
+              {
+                "name": "type",
+                "type": "byte",
+                "nullable": false,
+                "metadata": {}
+              },
+              {
+                "name": "size",
+                "type": "integer",
+                "nullable": true,
+                "metadata": {}
+              },
+              {
+                "name": "indices",
+                "type": {
+                  "type": "array",
+                  "elementType": "integer",
+                  "containsNull": false
+                },
+                "nullable": true,
+                "metadata": {}
+              },
+              {
+                "name": "values",
+                "type": {
+                  "type": "array",
+                  "elementType": "double",
+                  "containsNull": false
+                },
+                "nullable": true,
+                "metadata": {}
+              }
+            ]
+          }
+        },
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "seed": 42,
+  "generation": "xxhash64(id, feature_name), Spark xxhash64 seed 42, pmod 1000000 / 1000000",
+  "label": "2*x1 - 1.3*x2 + sin(6*x3) + 0.8*x4*x5 + 0.4*(noise-0.5) > 0.7",
+  "split": "pmod(xxhash64(id, 'split'),100): <70 / [70,85) / >=85",
+  "identity": "id = integers 0..9999999, unique by spark.range; disjoint split conditions",
+  "source": "Семинар 9: генерация 10 млн строк в Spark",
+  "prepare_seconds": 9.625704250000126
+}

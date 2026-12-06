@@ -1,0 +1,41 @@
+{
+  "run_id": "benchmark_sgd_1",
+  "phase": "benchmark",
+  "family": "sgd",
+  "repeat": 1,
+  "parameters": {
+    "learning_rate": 4.0,
+    "l2": 0.0
+  },
+  "fit_seconds": 20.15874908400292,
+  "predict_seconds": 0.146638250000251,
+  "evaluation_seconds": 5.3975340420001885,
+  "total_seconds": 25.70292137600336,
+  "metrics": {
+    "PR-AUC": 0.9301194915329083,
+    "ROC-AUC": 0.9444521598736044,
+    "log_loss": 0.2988247749902931,
+    "precision": 0.8499521605725134,
+    "recall": 0.8410124914305047,
+    "threshold": 0.5,
+    "rows": 1501346
+  },
+  "model": {
+    "weights": [
+      2.090067087887522,
+      -1.4177596641162795,
+      -2.4234058259587803,
+      0.4355364915991273,
+      0.43349476549898036
+    ],
+    "intercept": -0.5280767971061483,
+    "l2": 0.0,
+    "learning_rate": 4.0,
+    "best_iteration": 34,
+    "best_validation_loss": 0.2986965357499375,
+    "stop_reason": "validation_patience",
+    "iterations": 39,
+    "seed": 42,
+    "fit_seconds": 20.15874908400292
+  }
+}

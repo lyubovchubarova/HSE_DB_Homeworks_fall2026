@@ -1,0 +1,56 @@
+{
+  "run_id": "select_sgd_lr1.0_l20.01",
+  "phase": "selection",
+  "family": "sgd",
+  "parameters": {
+    "learning_rate": 1.0,
+    "l2": 0.01
+  },
+  "fit_seconds": 31.173393999997643,
+  "validation_seconds": 5.569886249999399,
+  "total_seconds": 36.74328024999704,
+  "validation": {
+    "PR-AUC": 0.93003932830273,
+    "ROC-AUC": 0.9445200523447627,
+    "log_loss": 0.3124029995072565,
+    "precision": 0.8527393475703816,
+    "recall": 0.8369574745963422,
+    "threshold": 0.5,
+    "rows": 1499922
+  },
+  "thresholds": [
+    {
+      "threshold": 0.3,
+      "precision": 0.7574807428760456,
+      "recall": 0.9526457097943192
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.8527393475703816,
+      "recall": 0.8369574745963422
+    },
+    {
+      "threshold": 0.7,
+      "precision": 0.9244816289292527,
+      "recall": 0.6624623161122857
+    }
+  ],
+  "model": {
+    "weights": [
+      1.5044485706750028,
+      -1.016213674816493,
+      -1.7583903629678213,
+      0.3100130830930771,
+      0.30855675111504627
+    ],
+    "intercept": -0.4063347703824189,
+    "l2": 0.01,
+    "learning_rate": 1.0,
+    "best_iteration": 60,
+    "best_validation_loss": 0.312402999507257,
+    "stop_reason": "max_iter",
+    "iterations": 60,
+    "seed": 42,
+    "fit_seconds": 31.173393999997643
+  }
+}
