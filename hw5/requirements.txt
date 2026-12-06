@@ -1,0 +1,9 @@
+pyspark==4.0.1
+numpy==1.26.4
+pyarrow==21.0.0
+matplotlib==3.10.7
+PyYAML==6.0.2
+psutil==5.9.0
+pytest==8.0.2
+scikit-learn==1.5.2
+requests==2.29.0

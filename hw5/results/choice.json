@@ -1,0 +1,15 @@
+{
+  "k": 2,
+  "elbow_candidate": 8,
+  "compared_k": [
+    2,
+    3
+  ],
+  "elbow_silhouette": -0.03645012489943152,
+  "fallback": true,
+  "silhouette_means": {
+    "2": 0.0672596705276956,
+    "3": 0.04603592270284841
+  },
+  "rule": "Elbow; if its silhouette is negative use best grid silhouette; compare adjacent k"
+}

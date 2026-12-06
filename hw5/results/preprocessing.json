@@ -1,0 +1,7 @@
+{
+  "scale": 0.12499999992031895,
+  "fit_rows": 1490000,
+  "method": "x / sqrt(mean(x**2))",
+  "source_sha256": "0123540b3ac9ad5239c6154b16036dc7596219266baa52e60602dbd20d084f54",
+  "control_sha256": "52c60f00ddf09d2b8538507a506c684354255f6597613e9b997e95a4f3abf425"
+}

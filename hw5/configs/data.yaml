@@ -1,0 +1,16 @@
+source_url: https://cloud.mail.ru/public/Cu8N/zkjtQdfwv
+sha256: 0123540b3ac9ad5239c6154b16036dc7596219266baa52e60602dbd20d084f54
+object: document
+dimensions: 64
+features: "x_00 ... x_63: координаты выданного векторного представления документа"
+feature_meaning: "Модель и смысл отдельных координат не указаны в исходном задании"
+license: "Учебный набор из прошлогодней домашки по алгоритмам про kNN. Отдельная лицензия не указана"
+id: "Номер строки исходного NPY, начиная с 0"
+missing: reject
+nan_and_inf: reject
+outliers: "Не удалять: нормы всех векторов близки к 1"
+scaling: "Один общий масштаб, рассчитанный по рабочему набору"
+control_size: 10000
+sample_size: 5000
+seed: 42
+partitions: 8

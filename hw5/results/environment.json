@@ -1,0 +1,14 @@
+{
+  "python": "3.12.2",
+  "spark": "4.0.1",
+  "java": "17.0.21.1+2-LTS",
+  "platform": "macOS-14.4-arm64-arm-64bit",
+  "cpu_count": 12,
+  "ram_gb": 36.0,
+  "master": "local[4]",
+  "partitions": 8,
+  "driver_memory": "3g",
+  "load_seconds": 12.308855957999185,
+  "source_prepare_seconds": 1.3609470829978818,
+  "memory_method": "Peak sum of RSS: Python driver, JVM and all child workers; 50 ms sampling"
+}
