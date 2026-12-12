@@ -1,0 +1,63 @@
+{
+  "parts": {
+    "test": {
+      "split": "test",
+      "rows": 3065347,
+      "users": 138493,
+      "movies": 24435,
+      "relevant_rows": 1459620
+    },
+    "valid": {
+      "split": "valid",
+      "rows": 2995066,
+      "users": 138493,
+      "movies": 20423,
+      "relevant_rows": 1417034
+    },
+    "train": {
+      "split": "train",
+      "rows": 13939850,
+      "users": 138493,
+      "movies": 20668,
+      "relevant_rows": 7118756
+    }
+  },
+  "checks": {
+    "rows": 20000263,
+    "original_rows": 20000263,
+    "overlap_rows": 0,
+    "order_violations": 0
+  },
+  "users": 138493,
+  "valid_missing_users": 0,
+  "valid_cold": {
+    "userId": {
+      "total": 138493,
+      "cold": 0,
+      "fraction": 0.0
+    },
+    "movieId": {
+      "total": 20423,
+      "cold": 2224,
+      "fraction": 0.10889683200313373
+    }
+  },
+  "test_missing_users": 0,
+  "test_cold": {
+    "userId": {
+      "total": 138493,
+      "cold": 0,
+      "fraction": 0.0
+    },
+    "movieId": {
+      "total": 24435,
+      "cold": 5192,
+      "fraction": 0.21248209535502352
+    }
+  },
+  "history": {
+    "min": 14,
+    "max": 6477,
+    "mean": 100.65382365895749
+  }
+}

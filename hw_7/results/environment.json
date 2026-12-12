@@ -1,0 +1,11 @@
+{
+  "python": "3.12.2",
+  "spark": "4.0.1",
+  "os": "macOS-14.4-arm64-arm-64bit",
+  "logical_cpus": 12,
+  "ram_bytes": 38654705664,
+  "master": "local[4]",
+  "driver_memory": "4g",
+  "partitions": 8,
+  "java": "17.0.21.1"
+}

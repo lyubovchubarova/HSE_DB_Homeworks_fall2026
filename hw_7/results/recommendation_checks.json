@@ -1,0 +1,24 @@
+{
+  "ALS": {
+    "seen_movies": 0,
+    "duplicate_movies": 0,
+    "bad_ranks": 0,
+    "unexpected_users": 0
+  },
+  "Popularity": {
+    "seen_movies": 0,
+    "duplicate_movies": 0,
+    "bad_ranks": 0,
+    "unexpected_users": 0
+  },
+  "ALS+fallback": {
+    "seen_movies": 0,
+    "duplicate_movies": 0,
+    "bad_ranks": 0,
+    "unexpected_users": 0
+  },
+  "fallback_added_rows": 0,
+  "fallback_affected_users": 0,
+  "repeat_order_differences": 0,
+  "new_user_list_length": 10
+}

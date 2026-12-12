@@ -1,0 +1,49 @@
+{
+  "initial": [
+    {
+      "rank": 32,
+      "regParam": 0.05,
+      "maxIter": 10
+    },
+    {
+      "rank": 32,
+      "regParam": 0.1,
+      "maxIter": 10
+    },
+    {
+      "rank": 64,
+      "regParam": 0.05,
+      "maxIter": 10
+    },
+    {
+      "rank": 64,
+      "regParam": 0.1,
+      "maxIter": 10
+    },
+    {
+      "rank": 128,
+      "regParam": 0.05,
+      "maxIter": 10
+    },
+    {
+      "rank": 128,
+      "regParam": 0.1,
+      "maxIter": 10
+    }
+  ],
+  "extended": [
+    {
+      "rank": 128,
+      "regParam": 0.05,
+      "maxIter": 20
+    },
+    {
+      "rank": 64,
+      "regParam": 0.05,
+      "maxIter": 20
+    }
+  ],
+  "seed": 42,
+  "implicitPrefs": false,
+  "selection": "P@10, full_list_coverage, fit_seconds"
+}

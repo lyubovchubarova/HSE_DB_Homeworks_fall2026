@@ -1,0 +1,500 @@
+{
+  "ALS": [
+    {
+      "movieId": 117909,
+      "userId": 1,
+      "score": 4.317099094390869,
+      "rank": 1,
+      "title": "The Kiss (1900)"
+    },
+    {
+      "movieId": 77736,
+      "userId": 1,
+      "score": 4.221732139587402,
+      "rank": 2,
+      "title": "Crazy Stone (Fengkuang de shitou) (2006)"
+    },
+    {
+      "movieId": 96631,
+      "userId": 1,
+      "score": 4.191615581512451,
+      "rank": 3,
+      "title": "Deathstalker II (1987)"
+    },
+    {
+      "movieId": 67135,
+      "userId": 1,
+      "score": 4.1888813972473145,
+      "rank": 4,
+      "title": "Night Has a Thousand Eyes (1948)"
+    },
+    {
+      "movieId": 31948,
+      "userId": 1,
+      "score": 4.1856369972229,
+      "rank": 5,
+      "title": "Phone Box, The (Cabina, La) (1972)"
+    },
+    {
+      "movieId": 25767,
+      "userId": 1,
+      "score": 4.146686553955078,
+      "rank": 6,
+      "title": "Man Who Laughs, The (1928)"
+    },
+    {
+      "movieId": 90821,
+      "userId": 1,
+      "score": 4.144310474395752,
+      "rank": 7,
+      "title": "Capricious Summer (Rozmarné léto) (1968)"
+    },
+    {
+      "movieId": 101850,
+      "userId": 1,
+      "score": 4.126077651977539,
+      "rank": 8,
+      "title": "Death on the Staircase (Soupçons) (2004)"
+    },
+    {
+      "movieId": 62063,
+      "userId": 1,
+      "score": 4.107638835906982,
+      "rank": 9,
+      "title": "Dead Man's Letters (Pisma myortvogo cheloveka) (1986)"
+    },
+    {
+      "movieId": 80195,
+      "userId": 1,
+      "score": 4.087265968322754,
+      "rank": 10,
+      "title": "Shouting Fire: Stories from the Edge of Free Speech (2009)"
+    },
+    {
+      "movieId": 77736,
+      "userId": 2,
+      "score": 5.534729957580566,
+      "rank": 1,
+      "title": "Crazy Stone (Fengkuang de shitou) (2006)"
+    },
+    {
+      "movieId": 79718,
+      "userId": 2,
+      "score": 5.166366100311279,
+      "rank": 2,
+      "title": "Sheep Eaters (Lampaansyöjät) (1972)"
+    },
+    {
+      "movieId": 96631,
+      "userId": 2,
+      "score": 5.163973808288574,
+      "rank": 3,
+      "title": "Deathstalker II (1987)"
+    },
+    {
+      "movieId": 47460,
+      "userId": 2,
+      "score": 5.1286211013793945,
+      "rank": 4,
+      "title": "Peking Opera Blues (Do ma daan) (1986)"
+    },
+    {
+      "movieId": 69489,
+      "userId": 2,
+      "score": 5.036086082458496,
+      "rank": 5,
+      "title": "How I Unleashed World War II (Jak rozpetalem II wojne swiatowa) (1970)"
+    },
+    {
+      "movieId": 89349,
+      "userId": 2,
+      "score": 5.022397041320801,
+      "rank": 6,
+      "title": "Misérables, Les (1934)"
+    },
+    {
+      "movieId": 117909,
+      "userId": 2,
+      "score": 4.967977523803711,
+      "rank": 7,
+      "title": "The Kiss (1900)"
+    },
+    {
+      "movieId": 260,
+      "userId": 2,
+      "score": 4.950372695922852,
+      "rank": 8,
+      "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+      "movieId": 27112,
+      "userId": 2,
+      "score": 4.923544406890869,
+      "rank": 9,
+      "title": "Tough Ones, The (Häjyt) (1999)"
+    },
+    {
+      "movieId": 47538,
+      "userId": 2,
+      "score": 4.915337562561035,
+      "rank": 10,
+      "title": "Crime Busters (1977)"
+    }
+  ],
+  "Popularity": [
+    {
+      "movieId": 356,
+      "userId": 1,
+      "rank": 1,
+      "score": 54646.0,
+      "title": "Forrest Gump (1994)"
+    },
+    {
+      "movieId": 480,
+      "userId": 1,
+      "rank": 2,
+      "score": 48958.0,
+      "title": "Jurassic Park (1993)"
+    },
+    {
+      "movieId": 110,
+      "userId": 1,
+      "rank": 3,
+      "score": 45241.0,
+      "title": "Braveheart (1995)"
+    },
+    {
+      "movieId": 2571,
+      "userId": 1,
+      "rank": 4,
+      "score": 42284.0,
+      "title": "Matrix, The (1999)"
+    },
+    {
+      "movieId": 457,
+      "userId": 1,
+      "rank": 5,
+      "score": 42136.0,
+      "title": "Fugitive, The (1993)"
+    },
+    {
+      "movieId": 150,
+      "userId": 1,
+      "rank": 6,
+      "score": 41367.0,
+      "title": "Apollo 13 (1995)"
+    },
+    {
+      "movieId": 1,
+      "userId": 1,
+      "rank": 7,
+      "score": 40869.0,
+      "title": "Toy Story (1995)"
+    },
+    {
+      "movieId": 527,
+      "userId": 1,
+      "rank": 8,
+      "score": 40055.0,
+      "title": "Schindler's List (1993)"
+    },
+    {
+      "movieId": 592,
+      "userId": 1,
+      "rank": 9,
+      "score": 39662.0,
+      "title": "Batman (1989)"
+    },
+    {
+      "movieId": 1210,
+      "userId": 1,
+      "rank": 10,
+      "score": 38538.0,
+      "title": "Star Wars: Episode VI - Return of the Jedi (1983)"
+    },
+    {
+      "movieId": 296,
+      "userId": 2,
+      "rank": 1,
+      "score": 57310.0,
+      "title": "Pulp Fiction (1994)"
+    },
+    {
+      "movieId": 356,
+      "userId": 2,
+      "rank": 2,
+      "score": 54646.0,
+      "title": "Forrest Gump (1994)"
+    },
+    {
+      "movieId": 318,
+      "userId": 2,
+      "rank": 3,
+      "score": 53402.0,
+      "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+      "movieId": 593,
+      "userId": 2,
+      "rank": 4,
+      "score": 53083.0,
+      "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+      "movieId": 260,
+      "userId": 2,
+      "rank": 5,
+      "score": 45324.0,
+      "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+      "movieId": 2571,
+      "userId": 2,
+      "rank": 6,
+      "score": 42284.0,
+      "title": "Matrix, The (1999)"
+    },
+    {
+      "movieId": 457,
+      "userId": 2,
+      "rank": 7,
+      "score": 42136.0,
+      "title": "Fugitive, The (1993)"
+    },
+    {
+      "movieId": 150,
+      "userId": 2,
+      "rank": 8,
+      "score": 41367.0,
+      "title": "Apollo 13 (1995)"
+    },
+    {
+      "movieId": 1,
+      "userId": 2,
+      "rank": 9,
+      "score": 40869.0,
+      "title": "Toy Story (1995)"
+    },
+    {
+      "movieId": 527,
+      "userId": 2,
+      "rank": 10,
+      "score": 40055.0,
+      "title": "Schindler's List (1993)"
+    }
+  ],
+  "ALS+fallback": [
+    {
+      "movieId": 117909,
+      "userId": 1,
+      "rank": 1,
+      "score": 4.317099094390869,
+      "title": "The Kiss (1900)"
+    },
+    {
+      "movieId": 77736,
+      "userId": 1,
+      "rank": 2,
+      "score": 4.221732139587402,
+      "title": "Crazy Stone (Fengkuang de shitou) (2006)"
+    },
+    {
+      "movieId": 96631,
+      "userId": 1,
+      "rank": 3,
+      "score": 4.191615581512451,
+      "title": "Deathstalker II (1987)"
+    },
+    {
+      "movieId": 67135,
+      "userId": 1,
+      "rank": 4,
+      "score": 4.1888813972473145,
+      "title": "Night Has a Thousand Eyes (1948)"
+    },
+    {
+      "movieId": 31948,
+      "userId": 1,
+      "rank": 5,
+      "score": 4.1856369972229,
+      "title": "Phone Box, The (Cabina, La) (1972)"
+    },
+    {
+      "movieId": 25767,
+      "userId": 1,
+      "rank": 6,
+      "score": 4.146686553955078,
+      "title": "Man Who Laughs, The (1928)"
+    },
+    {
+      "movieId": 90821,
+      "userId": 1,
+      "rank": 7,
+      "score": 4.144310474395752,
+      "title": "Capricious Summer (Rozmarné léto) (1968)"
+    },
+    {
+      "movieId": 101850,
+      "userId": 1,
+      "rank": 8,
+      "score": 4.126077651977539,
+      "title": "Death on the Staircase (Soupçons) (2004)"
+    },
+    {
+      "movieId": 62063,
+      "userId": 1,
+      "rank": 9,
+      "score": 4.107638835906982,
+      "title": "Dead Man's Letters (Pisma myortvogo cheloveka) (1986)"
+    },
+    {
+      "movieId": 80195,
+      "userId": 1,
+      "rank": 10,
+      "score": 4.087265968322754,
+      "title": "Shouting Fire: Stories from the Edge of Free Speech (2009)"
+    },
+    {
+      "movieId": 77736,
+      "userId": 2,
+      "rank": 1,
+      "score": 5.534729957580566,
+      "title": "Crazy Stone (Fengkuang de shitou) (2006)"
+    },
+    {
+      "movieId": 79718,
+      "userId": 2,
+      "rank": 2,
+      "score": 5.166366100311279,
+      "title": "Sheep Eaters (Lampaansyöjät) (1972)"
+    },
+    {
+      "movieId": 96631,
+      "userId": 2,
+      "rank": 3,
+      "score": 5.163973808288574,
+      "title": "Deathstalker II (1987)"
+    },
+    {
+      "movieId": 47460,
+      "userId": 2,
+      "rank": 4,
+      "score": 5.1286211013793945,
+      "title": "Peking Opera Blues (Do ma daan) (1986)"
+    },
+    {
+      "movieId": 69489,
+      "userId": 2,
+      "rank": 5,
+      "score": 5.036086082458496,
+      "title": "How I Unleashed World War II (Jak rozpetalem II wojne swiatowa) (1970)"
+    },
+    {
+      "movieId": 89349,
+      "userId": 2,
+      "rank": 6,
+      "score": 5.022397041320801,
+      "title": "Misérables, Les (1934)"
+    },
+    {
+      "movieId": 117909,
+      "userId": 2,
+      "rank": 7,
+      "score": 4.967977523803711,
+      "title": "The Kiss (1900)"
+    },
+    {
+      "movieId": 260,
+      "userId": 2,
+      "rank": 8,
+      "score": 4.950372695922852,
+      "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+      "movieId": 27112,
+      "userId": 2,
+      "rank": 9,
+      "score": 4.923544406890869,
+      "title": "Tough Ones, The (Häjyt) (1999)"
+    },
+    {
+      "movieId": 47538,
+      "userId": 2,
+      "rank": 10,
+      "score": 4.915337562561035,
+      "title": "Crime Busters (1977)"
+    }
+  ],
+  "new_user": [
+    {
+      "movieId": 296,
+      "userId": 0,
+      "rank": 1,
+      "score": 57310.0,
+      "title": "Pulp Fiction (1994)"
+    },
+    {
+      "movieId": 356,
+      "userId": 0,
+      "rank": 2,
+      "score": 54646.0,
+      "title": "Forrest Gump (1994)"
+    },
+    {
+      "movieId": 318,
+      "userId": 0,
+      "rank": 3,
+      "score": 53402.0,
+      "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+      "movieId": 593,
+      "userId": 0,
+      "rank": 4,
+      "score": 53083.0,
+      "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+      "movieId": 480,
+      "userId": 0,
+      "rank": 5,
+      "score": 48958.0,
+      "title": "Jurassic Park (1993)"
+    },
+    {
+      "movieId": 260,
+      "userId": 0,
+      "rank": 6,
+      "score": 45324.0,
+      "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+      "movieId": 110,
+      "userId": 0,
+      "rank": 7,
+      "score": 45241.0,
+      "title": "Braveheart (1995)"
+    },
+    {
+      "movieId": 2571,
+      "userId": 0,
+      "rank": 8,
+      "score": 42284.0,
+      "title": "Matrix, The (1999)"
+    },
+    {
+      "movieId": 589,
+      "userId": 0,
+      "rank": 9,
+      "score": 42252.0,
+      "title": "Terminator 2: Judgment Day (1991)"
+    },
+    {
+      "movieId": 457,
+      "userId": 0,
+      "rank": 10,
+      "score": 42136.0,
+      "title": "Fugitive, The (1993)"
+    }
+  ]
+}
